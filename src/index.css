@@ -1,0 +1,119 @@
+/* Global styles */
+body {
+  font-family: 'Manrope', 'Cairo', sans-serif;
+  direction: rtl;
+}
+
+h1, h2, h3, h4, .font-serif, .font-headline {
+  font-family: 'Noto Serif', 'Tajawal', serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Button gradient */
+.btn-gradient {
+  background: linear-gradient(135deg, #0d631b 0%, #2e7d32 100%);
+}
+
+.organic-gradient {
+  background: linear-gradient(135deg, #0D631B 0%, #2E7D32 100%);
+}
+
+/* Animation staggering */
+.stagger-1 { animation-delay: 100ms; }
+.stagger-2 { animation-delay: 200ms; }
+.stagger-3 { animation-delay: 300ms; }
+.stagger-4 { animation-delay: 400ms; }
+.stagger-5 { animation-delay: 500ms; }
+.stagger-6 { animation-delay: 600ms; }
+
+/* Smooth filter label hover */
+.filter-label-hover { transition: all 0.3s ease; }
+.filter-label-hover:hover { transform: translateX(-4px); }
+
+/* Glass nav */
+.glass-nav { backdrop-filter: blur(20px); }
+
+/* No scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Hover lift */
+.hover-lift {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+/* Reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Editorial shadow */
+.editorial-shadow {
+  box-shadow: 0px 8px 24px rgba(26, 28, 25, 0.05);
+}
+
+/* Tab content */
+.tab-content {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Link premium */
+.link-premium { position: relative; }
+.link-premium::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  right: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+.link-premium:hover::after { width: 100%; }
+
+/* Button premium */
+.btn-premium {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-premium:hover {
+  filter: brightness(1.1);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(13, 99, 27, 0.2);
+}
+
+/* Marquee */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+.animate-marquee-text {
+  display: flex;
+  animation: marquee 40s linear infinite;
+}
+
+/* Slow Zoom */
+@keyframes slowZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+/* Animations for opacity-0 initial state used in HTML pages */
+.opacity-0 { opacity: 0; }
+
+/* Glass header */
+.glass-header {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
